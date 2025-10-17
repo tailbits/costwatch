@@ -6,10 +6,10 @@ import (
 	"net/http"
 
 	"github.com/aws/smithy-go/ptr"
-	"github.com/magicbell/mason"
-	"github.com/magicbell/mason/openapi"
 	"github.com/swaggest/openapi-go/openapi31"
 	"github.com/tailbits/costwatch/internal/web"
+	"github.com/tailbits/mason"
+	"github.com/tailbits/mason/openapi"
 )
 
 // SetupRoutes registers the GET /openapi.json endpoint on the provided mason API.

@@ -3,7 +3,7 @@ package web
 import (
 	"embed"
 
-	"github.com/magicbell/mason"
+	"github.com/tailbits/mason
 )
 
 // Middleware is a function designed to run some code before and/or after

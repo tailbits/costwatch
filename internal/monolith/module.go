@@ -3,7 +3,7 @@ package monolith
 import (
 	"context"
 
-	"github.com/magicbell/mason"
+	"github.com/tailbits/mason
 )
 
 type Module interface {

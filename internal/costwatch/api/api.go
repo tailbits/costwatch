@@ -5,7 +5,6 @@ import (
 	"log/slog"
 	"os"
 
-	"github.com/magicbell/mason"
 	"github.com/tailbits/costwatch/internal/clickstore"
 	"github.com/tailbits/costwatch/internal/costwatch/app"
 	ctlinfra "github.com/tailbits/costwatch/internal/costwatch/infra/catalog"
@@ -13,6 +12,7 @@ import (
 	envinfra "github.com/tailbits/costwatch/internal/costwatch/infra/env"
 	sqlinfra "github.com/tailbits/costwatch/internal/costwatch/infra/sqlite"
 	"github.com/tailbits/costwatch/internal/sqlstore"
+	"github.com/tailbits/mason"
 )
 
 // API wires ClickHouse and CostWatch and exposes HTTP routes.

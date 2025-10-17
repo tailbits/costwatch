@@ -8,7 +8,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/magicbell/mason/model"
+	"github.com/tailbits/mason/model"
 )
 
 type UsageResponse QueryResult[Record]

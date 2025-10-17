@@ -4,8 +4,8 @@ package monolith
 import (
 	"log/slog"
 
-	"github.com/magicbell/mason"
 	"github.com/tailbits/costwatch/internal/appconfig"
+	"github.com/tailbits/mason"
 )
 
 type Monolith interface {

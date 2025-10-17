@@ -9,8 +9,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/magicbell/mason/model"
 	"github.com/tailbits/costwatch/internal/costwatch/port"
+	"github.com/tailbits/mason/model"
 )
 
 type AlertRuleListResponse struct {

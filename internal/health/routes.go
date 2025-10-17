@@ -5,8 +5,8 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/magicbell/mason"
-	"github.com/magicbell/mason/model"
+	"github.com/tailbits/mason"
+	"github.com/tailbits/mason/model"
 )
 
 // SetupRoutes registers the healthcheck route on the provided mason API.

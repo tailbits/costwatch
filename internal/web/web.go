@@ -10,9 +10,9 @@ import (
 	"time"
 
 	"github.com/go-chi/chi/v5"
-	"github.com/magicbell/mason"
-	"github.com/magicbell/mason/model"
 	"github.com/tailbits/costwatch/internal/webctx"
+	"github.com/tailbits/mason"
+	"github.com/tailbits/mason/model"
 )
 
 type APISchema struct {
