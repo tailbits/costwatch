@@ -15,7 +15,6 @@ require (
 	github.com/code-inbox/mason-go v0.0.0-20250506075040-3324ba8a18bc
 	github.com/go-chi/chi/v5 v5.2.3
 	github.com/joho/godotenv v1.5.1
-	github.com/magicbell/mason v0.0.0-20250804124936-04a0b90f9eec
 	github.com/swaggest/openapi-go v0.2.59
 	github.com/tailbits/mason v0.0.0-20251017160742-e177f35d6b54
 	modernc.org/sqlite v1.38.2
